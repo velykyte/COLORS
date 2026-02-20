@@ -1,0 +1,8 @@
+---
+name: success
+description: This is a new rule
+---
+
+# Overview
+
+Whenever a photo is successfully uploaded and processed, the application must display the message “great success!”.
